@@ -1,0 +1,23 @@
+{
+  "name": "ghar-kahani-video",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "@resvg/resvg-js": "2.6.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.552",
+    "three": "0.188.0"
+  },
+  "scripts": {
+    "full": "npm install --no-audit --no-fund && node render.mjs",
+    "preview": "node render.mjs preview",
+    "stills": "node render.mjs stills"
+  },
+  "type": "module"
+}
